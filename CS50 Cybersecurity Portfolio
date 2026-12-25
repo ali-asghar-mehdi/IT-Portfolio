@@ -1,2 +1,63 @@
-Ali Asghar
+# Phishing & Social Engineering Spotter Guide
 
+**Course:** CS50's Introduction to Cybersecurity (Harvard University)  
+**Focus:** Identifying common phishing tactics, analyzing suspicious messages, and verifying requests safely.
+
+---
+
+## Overview
+Phishing is one of the most common entry-level cybersecurity threats faced by students, everyday users, and IT support teams. Rather than breaking technical systems directly, attackers rely on social engineering—using urgency, trust, or confusion—to trick people into revealing passwords, verification codes, or personal data.
+
+This guide documents common red flags, walks through simulated examples, and provides a quick verification checklist anyone can use before clicking a link or replying to a message.
+
+---
+
+## 1. Common Phishing Red Flags
+
+| Red Flag | Example | Why It Is Suspicious |
+| :--- | :--- | :--- |
+| **Urgency or Threats** | *"Your account will be deleted in 2 hours!"* | Creates panic so you act before checking details. |
+| **Lookalike Domains** | `support@paypa1-alerts.com` instead of `paypal.com` | Swaps characters (`1` for `l`, `rn` for `m`) or adds extra words to mimic real organizations. |
+| **Mismatched Links** | Text says *"Open Student Portal"* but links to an unrelated URL | Display text can hide where a link actually goes. |
+| **Generic Greetings** | *"Dear Customer"* or *"Dear User"* | Organizations where you hold an account typically use your actual name. |
+| **Unexpected Attachments** | Unrequested `.zip`, `.html`, or invoice PDF files | Can contain malware or open fake sign-in pages. |
+| **Requests for Credentials** | *"Reply with your 6-digit login code"* | Legitimate IT helpdesks and banks do not ask for passwords or MFA codes. |
+
+---
+
+## 2. Simulated Phishing Examples
+
+### Example A: Fake IT Helpdesk Email
+> **From:** `it-helpdesk@school-portal-verify.net`  
+> **Subject:** URGENT: Password Expiring Today!  
+>  
+> *Dear Student,*  
+> *Your account will be permanently locked in 4 hours unless you confirm your login details. Click below to keep your access:*  
+> `[Verify Account Now]`
+
+**Analysis:**
+* **Suspicious domain:** Uses `school-portal-verify.net` rather than the official school domain.
+* **Artificial deadline:** A 4-hour warning tries to force a rushed click.
+* **Generic greeting:** Does not address the student by name.
+* **Unsafe request:** Directs the user to enter credentials through an emailed link.
+
+---
+
+### Example B: Fake Delivery Text (Smishing)
+> **Message:** *Delivery attempt failed due to incomplete address. Reschedule within 12 hours or your package will be returned: `http://track-parcel-update[.]info/confirm`*
+
+**Analysis:**
+* **Short urgency window:** Pressures the reader to click quickly without checking an actual order.
+* **Unrecognized URL:** Uses a generic domain (`.info`) instead of the courier's real website.
+* **Missing details:** Provides no tracking number, sender name, or specific order info.
+
+---
+
+## 3. Safe Verification Checklist
+
+Before clicking a link, downloading a file, or replying to an unexpected message:
+
+1. **Pause:** Step back from urgent deadlines, warnings, or prizes.
+2. **Inspect the sender:** Check the full email address or phone number, not just the display name.
+3. **Hover before clicking:** On a computer, hover over links to preview the true destination URL.
+4. **Verify
